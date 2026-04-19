@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel - UniClubs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white flex">
+
+  <!-- Sidebar -->
+  <aside class="w-64 h-screen bg-gray-800 p-5">
+    <h1 class="text-2xl font-bold text-purple-400 mb-10">Admin Panel</h1>
+    <nav class="space-y-4">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="clubs.html">Clubs</a>
+      <a href="events.html">Events</a>
+      <a href="profile.html">Profile</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="flex-1 p-10 space-y-10">
+
+    <h2 class="text-3xl font-bold">Admin Dashboard</h2>
+
+    <!-- Stats -->
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-gray-800 p-6 rounded-2xl">
+        <h3 class="text-gray-400">Total Users</h3>
+        <p class="text-3xl font-bold">120</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-2xl">
+        <h3 class="text-gray-400">Total Clubs</h3>
+        <p class="text-3xl font-bold">15</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-2xl">
+        <h3 class="text-gray-400">Events</h3>
+        <p class="text-3xl font-bold">32</p>
+      </div>
+    </div>
+
+    <!-- Manage Users -->
+    <div class="bg-gray-800 p-6 rounded-2xl">
+      <h3 class="text-xl font-bold mb-4">Manage Users</h3>
+      <table class="w-full text-left">
+        <thead>
+          <tr class="text-gray-400">
+            <th>Name</th>
+            <th>Email</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Nada</td>
+            <td>nada@email.com</td>
+            <td>
+              <button onclick="alert('User deleted')" class="bg-red-500 px-3 py-1 rounded">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Club Requests -->
+    <div class="bg-gray-800 p-6 rounded-2xl">
+      <h3 class="text-xl font-bold mb-4">Club Requests</h3>
+      <div class="flex justify-between items-center bg-gray-700 p-4 rounded-xl">
+        <p>Photography Club</p>
+        <div class="space-x-2">
+          <button onclick="alert('Accepted')" class="bg-green-500 px-3 py-1 rounded">Accept</button>
+          <button onclick="alert('Rejected')" class="bg-red-500 px-3 py-1 rounded">Reject</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Simple Chart Placeholder -->
+    <div class="bg-gray-800 p-6 rounded-2xl">
+      <h3 class="text-xl font-bold mb-4">Statistics</h3>
+      <p class="text-gray-400">(You can connect this later to Chart.js)</p>
+    </div>
+
+  </main>
+
+</body>
+</html>

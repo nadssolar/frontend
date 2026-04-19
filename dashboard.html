@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - UniClubs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white flex">
+
+  <!-- Sidebar -->
+  <aside class="w-64 h-screen bg-gray-800 p-5">
+    <h1 class="text-2xl font-bold text-purple-400 mb-10">UniClubs</h1>
+    <nav class="space-y-4">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="clubs.html">Clubs</a>
+      <a href="events.html">Events</a>
+      <a href="profile.html">Profile</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 p-10">
+
+    <!-- Title -->
+    <h2 class="text-3xl font-bold mb-8">Dashboard</h2>
+
+    <!-- Stats Cards -->
+    <div class="grid md:grid-cols-3 gap-6 mb-10">
+
+      <div class="bg-gray-800 p-6 rounded-2xl hover:scale-105 transition">
+        <h3 class="text-gray-400">Clubs Joined</h3>
+        <p class="text-3xl font-bold">5</p>
+      </div>
+
+      <div class="bg-gray-800 p-6 rounded-2xl hover:scale-105 transition">
+        <h3 class="text-gray-400">Events Attended</h3>
+        <p class="text-3xl font-bold">12</p>
+      </div>
+
+      <div class="bg-gray-800 p-6 rounded-2xl hover:scale-105 transition">
+        <h3 class="text-gray-400">Pending Requests</h3>
+        <p class="text-3xl font-bold">2</p>
+      </div>
+
+    </div>
+
+    <!-- Recent Activities -->
+    <div class="bg-gray-800 p-6 rounded-2xl">
+      <h3 class="text-xl font-bold mb-4">Recent Activity</h3>
+      <ul class="space-y-3 text-gray-400">
+        <li>✔ Joined Tech Club</li>
+        <li>✔ Registered for Hackathon Event</li>
+        <li>✔ Requested to join Art Club</li>
+      </ul>
+    </div>
+
+  </main>
+
+</body>
+</html>
