@@ -1,0 +1,28 @@
+<!-- ================= CREATE CLUB PAGE ================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Club</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white flex items-center justify-center min-h-screen">
+
+  <div class="bg-gray-800 p-10 rounded-2xl w-full max-w-xl">
+    <h2 class="text-3xl font-bold mb-6">Create a New Club</h2>
+
+    <form class="space-y-5">
+      <input type="text" placeholder="Club Name" class="w-full p-3 rounded-xl bg-gray-700">
+      <input type="text" placeholder="Category (Tech, Art...)" class="w-full p-3 rounded-xl bg-gray-700">
+      <textarea placeholder="Description" class="w-full p-3 rounded-xl bg-gray-700"></textarea>
+
+      <button onclick="alert('Club request sent!')"
+        class="w-full bg-purple-500 py-3 rounded-xl hover:bg-purple-600">
+        Submit Request
+      </button>
+    </form>
+  </div>
+
+</body>
+</html>
